@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office Skills Examination</title><link rel="stylesheet" href="styles.css"></head><body>
+<header class="topbar"><div class="brand"><span class="logo">OS</span><div><b>Office Skills Exam</b><small>Online Examination Portal</small></div></div><span class="pill">30-minute assessment</span></header>
+<main class="shell">
+<section id="loginView" class="panel login"><p class="eyebrow">WELCOME</p><h1>Student Login</h1><p class="muted">Enter your assigned Student ID and password.</p>
+<form id="loginForm"><label>Student ID<input id="studentId" required autocomplete="username" placeholder="e.g. STU001"></label><label>Password<input id="studentPassword" type="password" required autocomplete="current-password" placeholder="Enter password"></label><button class="primary wide">Login</button><p id="loginError" class="error"></p></form>
+<p class="hint">Each student has a separate login and a different randomized question paper.</p></section>
+<section id="nameView" class="panel login hidden"><p class="eyebrow">STUDENT DETAILS</p><h1>Enter your name</h1><form id="nameForm"><label>Full name<input id="fullName" maxlength="80" required placeholder="Your full name"></label><label>Email address<input id="studentEmail" type="email" maxlength="254" required autocomplete="email" placeholder="you@example.com"></label><button class="primary wide">Start exam</button></form></section>
+<section id="examView" class="hidden"><div class="exam-head panel"><div><p class="eyebrow">MS OFFICE ASSESSMENT</p><h1 id="studentHeading">Student</h1><p id="studentSub" class="muted"></p></div><div class="timer"><small>TIME REMAINING</small><strong id="timer">30:00</strong></div></div>
+<div class="layout"><aside class="panel side"><b>Question navigator</b><div id="questionNav" class="nav"></div><p class="muted small" id="answeredCount">0 answered</p></aside>
+<article class="panel question"><div class="meta"><span id="questionCount">Question 1 of 50</span><span class="pill" id="topic">Topic</span></div><h2 id="questionText"></h2><div id="options" class="options"></div><div class="actions"><button id="prevBtn" class="secondary">Previous</button><button id="nextBtn" class="primary">Next question</button></div></article></div>
+<div class="submit-row"><span class="muted">Your answers are kept in this browser while you take the exam.</span><button id="submitBtn" class="danger">Submit exam</button></div></section>
+<section id="resultView" class="panel result hidden"><div class="success">✓</div><p class="eyebrow">EXAM SUBMITTED</p><h1>Result</h1><p id="resultStudent" class="muted"></p><div class="score" id="score"></div><p id="percentage" class="muted"></p><p id="submitReason"></p><p id="emailNotice" class="email-notice" aria-live="polite"></p><section id="answerReview" class="answer-review hidden"><h2>Review your mistakes</h2><p class="muted review-intro">Questions answered incorrectly or left unanswered are listed below.</p><div id="wrongAnswersList"></div></section><button id="backBtn" class="secondary">Back to login</button></section>
+</main>
+<div id="violationOverlay" class="violation-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="violationTitle">
+  <div class="violation-card">
+    <p class="eyebrow">EXAM SECURITY WARNING</p>
+    <h2 id="violationTitle">First security warning</h2>
+    <p id="violationMessage">This is your first violation. A second violation will automatically submit your exam.</p>
+    <button id="returnExamBtn" class="primary wide" type="button">Return to exam</button>
+  </div>
+</div>
+<footer>Office Skills Examination Portal · HTML, CSS and JavaScript only</footer><script src="app.js"></script></body></html>

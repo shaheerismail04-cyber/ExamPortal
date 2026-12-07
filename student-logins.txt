@@ -1,0 +1,19 @@
+STUDENT LOGIN CREDENTIALS
+
+STU001    Word@101
+STU002    Excel@202
+STU003    Power@303
+STU004    Office@404
+STU005    Skill@505
+STU006    Exam@606
+STU007    Learn@707
+STU008    Test@808
+STU009    Student@909
+STU010    Office@110
+STU011    Skill@211
+STU012    Exam@312
+STU013    Word@413
+STU014    Excel@514
+STU015    Power@615
+
+Each student receives a different randomized set of 50 questions.
